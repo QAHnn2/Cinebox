@@ -534,7 +534,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "cinebox-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "blake3",
@@ -556,7 +556,7 @@ dependencies = [
 
 [[package]]
 name = "cinebox-db"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "parking_lot",
  "pinyin",
@@ -571,7 +571,7 @@ dependencies = [
 
 [[package]]
 name = "cinebox-desktop"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cinebox-core",
  "serde",
@@ -587,7 +587,7 @@ dependencies = [
 
 [[package]]
 name = "cinebox-devserver"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "axum",
  "cinebox-core",
@@ -600,7 +600,7 @@ dependencies = [
 
 [[package]]
 name = "cinebox-media"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "blurhash",
  "fast_image_resize",
@@ -612,7 +612,7 @@ dependencies = [
 
 [[package]]
 name = "cinebox-scanner"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "encoding_rs",
  "rayon",
@@ -623,7 +623,7 @@ dependencies = [
 
 [[package]]
 name = "cinebox-scrape"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "parking_lot",
  "percent-encoding",
