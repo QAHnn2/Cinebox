@@ -1,0 +1,19 @@
+{
+  "name": "@cinebox/gen-testdata",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "生成 Cinebox 测试媒体库：0 字节视频文件 + NFO + 图片",
+  "scripts": {
+    "gen": "tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  }
+}

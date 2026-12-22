@@ -1,0 +1,15 @@
+[package]
+name = "cinebox-scanner"
+description = "媒体库扫描：目录遍历、文件名解析、NFO 读取、影片归组"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rayon.workspace = true
+regex.workspace = true
+roxmltree = "0.21"
+encoding_rs = "0.8"
+
+[dev-dependencies]
+tempfile = "3"

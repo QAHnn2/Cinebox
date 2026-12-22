@@ -1,0 +1,19 @@
+[package]
+name = "cinebox-db"
+description = "SQLite 存储：迁移、仓储、查询与全文搜索"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+parking_lot.workspace = true
+pinyin = "0.11"
+
+[dev-dependencies]
+tempfile = "3"

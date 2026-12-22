@@ -1,0 +1,16 @@
+[package]
+name = "cinebox-media"
+description = "图片处理：缩略图（WebP）、BlurHash、主色提取"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif", "bmp"] }
+fast_image_resize = { version = "6", features = ["image"] }
+webp = "0.3"
+blurhash = "0.2"
+
+[dev-dependencies]
+tempfile = "3"

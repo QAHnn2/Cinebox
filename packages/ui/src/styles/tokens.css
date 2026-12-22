@@ -1,0 +1,106 @@
+/*
+ * Cinebox 设计令牌。组件只引用这些变量，主题 = 一组变量值。
+ * 规范见 docs/02-交互与视觉设计.md §3。
+ */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-base: #0e0f12;
+  --bg-raised: #16181d;
+  --bg-overlay: #1e2128;
+  --bg-sunken: #0a0b0d;
+  --bg-hover: rgb(255 255 255 / 0.06);
+  --bg-active: rgb(255 255 255 / 0.1);
+  --bg-scrim: rgb(0 0 0 / 0.55);
+
+  --border-subtle: rgb(255 255 255 / 0.08);
+  --border-strong: rgb(255 255 255 / 0.16);
+
+  --text-primary: #f2f3f5;
+  --text-secondary: #a3a8b3;
+  --text-tertiary: #6b7080;
+  --text-on-media: #ffffff;
+
+  --accent: #e8b04b;
+  --accent-hover: #f0c068;
+  --accent-contrast: #1a1300;
+  --accent-soft: rgb(232 176 75 / 0.16);
+
+  --rating: #f5c518;
+  --success: #3fb97a;
+  --warning: #e8a33d;
+  --danger: #e5484d;
+  --danger-soft: rgb(229 72 77 / 0.16);
+
+  --shadow-card-hover: 0 12px 32px rgb(0 0 0 / 0.45);
+  --shadow-overlay: 0 16px 48px rgb(0 0 0 / 0.55);
+
+  /* 详情页运行时写入海报主色 */
+  --dynamic-tint: #2a2f3a;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-base: #f6f6f7;
+  --bg-raised: #ffffff;
+  --bg-overlay: #ffffff;
+  --bg-sunken: #ececee;
+  --bg-hover: rgb(0 0 0 / 0.05);
+  --bg-active: rgb(0 0 0 / 0.08);
+  --bg-scrim: rgb(0 0 0 / 0.4);
+
+  --border-subtle: rgb(0 0 0 / 0.08);
+  --border-strong: rgb(0 0 0 / 0.16);
+
+  --text-primary: #17181c;
+  --text-secondary: #5b606b;
+  --text-tertiary: #8d929c;
+  --text-on-media: #ffffff;
+
+  --accent: #b97f12;
+  --accent-hover: #a06d0c;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgb(185 127 18 / 0.12);
+
+  --rating: #d99a00;
+  --success: #1f9a5c;
+  --warning: #c2790f;
+  --danger: #d13438;
+  --danger-soft: rgb(209 52 56 / 0.1);
+
+  --shadow-card-hover: 0 12px 28px rgb(20 22 28 / 0.18);
+  --shadow-overlay: 0 16px 40px rgb(20 22 28 / 0.2);
+
+  --dynamic-tint: #d9dce3;
+}
+
+:root {
+  --font-sans:
+    "Inter Variable", "HarmonyOS Sans SC", "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.3, 0, 0, 1);
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+  --motion-slow: 360ms;
+
+  --titlebar-height: 44px;
+  --sidebar-width: 232px;
+  --sidebar-collapsed-width: 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+    --motion-slow: 0ms;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "cinebox",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @cinebox/desktop tauri dev",
+    "dev:web": "pnpm --filter @cinebox/desktop dev",
+    "build": "pnpm --filter @cinebox/desktop tauri build",
+    "storybook": "pnpm --filter @cinebox/ui storybook",
+    "testdata": "pnpm --filter @cinebox/gen-testdata gen",
+    "sync": "node tools/sync-portable.mjs",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "biome check .",
+    "format": "biome format --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "typescript": "7.0.2"
+  }
+}

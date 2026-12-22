@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "../src/styles/index.css";
+
+body {
+  min-height: 100vh;
+}

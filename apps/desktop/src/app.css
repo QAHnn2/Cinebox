@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "@cinebox/ui/styles.css";
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  user-select: none;
+}
+
+/* 标题栏任务中心图标：任务执行中时绿色渐变旋转光晕 + 呼吸发光 */
+@keyframes task-running-glow {
+  0% {
+    transform: rotate(0deg);
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: rotate(360deg);
+    opacity: 0.55;
+  }
+}
+
+@keyframes task-running-breathe {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 2px rgba(74, 222, 128, 0.45));
+  }
+  50% {
+    filter: drop-shadow(0 0 6px rgba(74, 222, 128, 0.95));
+  }
+}
+
+.task-running-glow {
+  animation: task-running-glow 2.4s linear infinite;
+}
+
+.task-running-breathe {
+  animation: task-running-breathe 1.6s ease-in-out infinite;
+}
+
+@keyframes settings-pane-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.settings-pane-enter {
+  animation: settings-pane-enter 0.22s var(--ease-standard, ease-out);
+}
+
+/* 3D DVD 艺术：整体轻浮、光盘镭射缓慢旋转 */
+@keyframes cbx-dvd-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes cbx-dvd-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 影片详情页右侧随机高光预览：悬浮在背景大图上，不挤占海报/标题的主布局 */
+.detail-rv-preview {
+  position: absolute;
+  top: 36px;
+  right: 56px;
+  width: clamp(420px, 36vw, 700px);
+  z-index: 10;
+}
+
+.detail-header-info.has-preview {
+  padding-right: calc(clamp(420px, 36vw, 700px) + 86px);
+}
+
+/* 可选中文本的区域显式开启 */
+.selectable,
+input,
+textarea {
+  user-select: text;
+}

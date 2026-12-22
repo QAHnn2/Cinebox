@@ -1,0 +1,36 @@
+# 依赖与构建产物
+node_modules/
+dist/
+storybook-static/
+target/
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地数据、测试媒体与备份（不提交）
+testdata/
+samples/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.zip
+
+# 个人配置与 Agent 临时文件
+.claude/
+backup-*/
+scripts/migrate_flickdeck.py
+.env
+.env.*
+.portable-manifest.json
+*.local
+
+# Tauri 生成物
+apps/desktop/src-tauri/gen/
+
+# 编辑器与 IDE
+.idea/
+.vscode/
+*.swp

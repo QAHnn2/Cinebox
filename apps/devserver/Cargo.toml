@@ -1,0 +1,15 @@
+[package]
+name = "cinebox-devserver"
+description = "开发用 HTTP 服务：在浏览器中用真实后端调试前端（pnpm dev:web）"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cinebox-core.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "net", "fs"] }
+futures-util = "0.3"

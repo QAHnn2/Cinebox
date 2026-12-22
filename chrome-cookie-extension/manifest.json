@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Cinebox Cookie 桥接",
+  "version": "1.0.0",
+  "description": "读取当前站点在 Chrome 中的 Cookie 并发送给本机 Cinebox，用于刮削器登录。",
+  "permissions": ["cookies"],
+  "host_permissions": ["<all_urls>", "http://127.0.0.1/*"],
+  "action": {
+    "default_title": "发送 Cookie 到 Cinebox",
+    "default_popup": "popup.html"
+  }
+}

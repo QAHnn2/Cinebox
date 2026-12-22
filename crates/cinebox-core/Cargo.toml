@@ -1,0 +1,28 @@
+[package]
+name = "cinebox-core"
+description = "Cinebox 应用服务：媒体库、扫描任务、图片任务、播放；统一的 RPC 入口"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cinebox-db.workspace = true
+cinebox-scanner.workspace = true
+cinebox-media.workspace = true
+cinebox-scrape.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+rayon.workspace = true
+parking_lot.workspace = true
+blake3 = "1"
+notify = "8"
+base64 = "0.22"
+# 代理密码存 Windows 凭据管理器
+keyring = { version = "3", features = ["windows-native"] }
+# 解码 net.exe 在中文 Windows 上的 GBK 输出
+encoding_rs = "0.8"
+
+[dev-dependencies]
+tempfile = "3"

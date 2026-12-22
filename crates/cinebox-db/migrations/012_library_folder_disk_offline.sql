@@ -1,0 +1,1 @@
+ALTER TABLE library_folder ADD COLUMN disk_offline INTEGER NOT NULL DEFAULT 0;

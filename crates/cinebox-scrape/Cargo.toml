@@ -1,0 +1,20 @@
+[package]
+name = "cinebox-scrape"
+description = "刮削中间层：统一数据模型、HTTP（代理 / 限速 / 重试）、各刮削源适配器"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+parking_lot.workspace = true
+# Windows 上用系统 TLS（schannel）：信任系统证书库，公司网络的代理证书也能正常工作
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "gzip", "socks", "native-tls"] }
+percent-encoding = "2"
+regex.workspace = true
+
+
+
